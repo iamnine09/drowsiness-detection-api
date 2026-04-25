@@ -325,3 +325,12 @@ while True:
 cap.release()
 cv2.destroyAllWindows()
 mixer.quit()
+
+
+
+
+
+
+
+
+
